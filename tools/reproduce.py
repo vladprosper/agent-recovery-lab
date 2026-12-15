@@ -17,7 +17,9 @@ def history_bytes():
     assert len(b.splitlines())==144
     return b
 def verify():
-    lines=(E/"payload-sha256.txt").read_text().splitlines()
+    public_manifest=E/"payload-sha256-public-v0.2.txt"
+    manifest_path=public_manifest if public_manifest.is_file() else E/"payload-sha256.txt"
+    lines=manifest_path.read_text().splitlines()
     for line in lines:
         sha,name=line.split("  ",1)
         assert digest((ROOT/name).read_bytes())==sha,name

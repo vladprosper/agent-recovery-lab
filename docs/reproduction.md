@@ -8,7 +8,7 @@ Use isolated local checkout, Python 3.11+ standard library. No server, credentia
     python tools/inspect_results.py
     python tools/figures.py --out local-runs/figures
 
-Verify checks included file inventory, source identity and reconstructed historical bytes. Tests execute all three suites. Fulfillment runs original v0.3 source and compares summary.csv and concatenated histories byte-for-byte. Assembly Python 3.12.16; archived main Python 3.13.5. If results differ preserve both outputs, report deviation; never change expected hashes.
+Verify checks the included file inventory using the public package manifest when present (otherwise the historical assembly manifest), source identity and reconstructed historical bytes. The frozen research snapshot and its original manifest remain unchanged at commit 09a6fb2f9e435e459011bdfbd7deeb120a6d6c3a. Tests execute all three suites. Fulfillment runs original v0.3 source and compares summary.csv and concatenated histories byte-for-byte. Assembly Python 3.12.16; archived main Python 3.13.5. If results differ preserve both outputs, report deviation; never change expected hashes.
 
 ## v0.2 original full freeze
 

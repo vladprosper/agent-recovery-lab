@@ -1,8 +1,10 @@
 # Agent Recovery Lab
 
-**Research companion to _Beyond the Kill Switch: The Economics of AI Agent Recovery_**
+**Research companion to _Beyond the Kill Switch: Which Work Can Restart?_**
 
-Vlad Stojanovski · independent research · private review repository (not a published paper or production implementation).
+Vlad Stojanovski · independent research · public working paper v0.2 (not peer reviewed; not a production implementation).
+
+**[Read the working paper (PDF)](paper/Beyond_the_Kill_Switch_Working_Paper_v0.2.pdf)** — [Paper, citation and version history](paper/README.md) · [Reproduce the results](docs/reproduction.md)
 
 An enterprise agent can be stopped while earlier business actions remain unresolved. Restoring its permission to operate does not establish that it is safe to retry an earlier action, release reservations, or execute a newly requested transaction. This repository studies those distinctions using deterministic synthetic business workflows.
 
@@ -59,6 +61,6 @@ These are separate synthetic experiments, not a pooled sample or a validated liv
 
 ## Status
 
-The paper is being developed. Public release and redistribution licensing are pending. No release DOI exists. No IBM/client data, proprietary product integration, live LLM, live IAM, network failure, actual warehouse or real operating-cost measurement is represented. See [citing](docs/citing.md) and [release review](docs/review-and-release.md).
+The paper is a publicly shared working draft, version 0.2, dated December 15, 2026. The three frozen experiment versions are distinct from the paper version. The original evidence is pinned to [commit 09a6fb2f9e435e459011bdfbd7deeb120a6d6c3a](https://github.com/vladprosper/agent-recovery-lab/tree/09a6fb2f9e435e459011bdfbd7deeb120a6d6c3a). The author welcomes technical scrutiny and may release later revisions separately. No DOI or peer review exists. No IBM/client data, proprietary product integration, live LLM, live IAM, network failure, actual warehouse or real operating-cost measurement is represented. See [citing](docs/citing.md) and [release review](docs/review-and-release.md).
 
-This independent research does not represent endorsement by IBM or any other organization.
+The original Python simulation, test and tooling code is MIT-licensed; the paper, figures, research documentation and archived data remain copyright © 2026 Vlad Stojanovski. See [LICENSE](LICENSE) for exact scope and permissions. This independent research does not represent endorsement by IBM or any other organization.
