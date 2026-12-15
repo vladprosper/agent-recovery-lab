@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you reference this research software, identify the exact commit or approved release and the experiment version."
+title: "Agent Recovery Lab: Reproducible experiments accompanying Beyond the Kill Switch"
+authors:
+  - family-names: Stojanovski
+    given-names: Vlad
+type: software
+repository-code: "https://github.com/vladprosper/agent-recovery-lab"
+abstract: "Deterministic synthetic simulations of business recovery after an agent is stopped, including transaction authorization, business deadlines and conditional economic evaluation. Private research review; no production or live LLM evidence."
+keywords:
+  - agent recovery
+  - transaction authorization
+  - business continuity
+  - reproducible simulation
+  - incident response

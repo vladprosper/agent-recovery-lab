@@ -1,0 +1,10 @@
+# Documentation index
+
+Read README first for business rationale and representative results. Then choose your path:
+
+- **Enterprise architects:** [scenario](fulfillment-scenario.md), [architecture](recovery-architecture.md), [economics](economics.md), [limitations](limitations.md), [glossary](glossary.md).
+- **Engineers and evaluators:** [experimental design](experimental-design.md), [source map](source-map.md), [evaluation](evaluation.md), [data dictionary](data-dictionary.md), [scenario catalog](scenario-catalog.md), [trace walkthrough](trace-walkthrough.md), [reproduction](reproduction.md).
+- **Researchers and reviewers:** [questions](research-questions.md), [claim/evidence](claim-evidence.md), [provenance](evidence-and-provenance.md), [research context](research-context.md), [citing](citing.md), [review and release](review-and-release.md).
+- **Historical reports:** [v0.2](../evidence/v0.2/RESULTS.md), [v0.2.1](../evidence/v0.2.1/RESULTS.md), [v0.3](../evidence/v0.3/RESULTS.md).
+
+The scope of the compact repository, archive retention, and checksums are in provenance. Non-favorable findings and limitations belong in the paper, not only this repository.

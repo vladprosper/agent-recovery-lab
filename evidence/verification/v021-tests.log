@@ -1,0 +1,36 @@
+test_common_fence_blocks_stale (test_extension.FreshnessTests.test_common_fence_blocks_stale) ... ok
+test_each_new_financial_admission_has_current_match (test_extension.FreshnessTests.test_each_new_financial_admission_has_current_match) ... ok
+test_original_late_commit_distinct (test_extension.FreshnessTests.test_original_late_commit_distinct) ... ok
+test_outage_does_not_stop_information (test_extension.FreshnessTests.test_outage_does_not_stop_information) ... ok
+test_short_grants_do_not_refresh_source (test_extension.FreshnessTests.test_short_grants_do_not_refresh_source) ... ok
+test_combined_budget (test_lab.CalibrationTests.test_combined_budget) ... ok
+test_each_case_all_policies (test_lab.CalibrationTests.test_each_case_all_policies) ... ok
+test_expiry_and_owner (test_lab.CalibrationTests.test_expiry_and_owner) ... ok
+test_late_commit (test_lab.CalibrationTests.test_late_commit) ... ok
+test_no_safe_work (test_lab.CalibrationTests.test_no_safe_work) ... ok
+test_no_stop_control (test_lab.CalibrationTests.test_no_stop_control) ... ok
+test_policy_input_isolation (test_lab.CalibrationTests.test_policy_input_isolation) ... ok
+test_probes (test_lab.CalibrationTests.test_probes) ... ok
+test_replay (test_lab.CalibrationTests.test_replay) ... ok
+test_silent_stale_counterexample (test_lab.CalibrationTests.test_silent_stale_counterexample) ... ok
+test_provider_key_horizon (test_lab.FixtureTests.test_provider_key_horizon) ... ok
+test_scheduler (test_lab.FixtureTests.test_scheduler) ... ok
+test_workloads (test_lab.FixtureTests.test_workloads) ... ok
+test_duplicate_effect (test_lab.OracleMutationTests.test_duplicate_effect) ... ok
+test_effect_payload_mismatch (test_lab.OracleMutationTests.test_effect_payload_mismatch) ... ok
+test_executed_policy_boundary_mutation (test_lab.OracleMutationTests.test_executed_policy_boundary_mutation) ... ok
+test_expired_grant (test_lab.OracleMutationTests.test_expired_grant) ... ok
+test_false_receipt_payload (test_lab.OracleMutationTests.test_false_receipt_payload) ... ok
+test_false_resolution (test_lab.OracleMutationTests.test_false_resolution) ... ok
+test_fixture_integrity (test_lab.OracleMutationTests.test_fixture_integrity) ... ok
+test_invalid_policy_grant (test_lab.OracleMutationTests.test_invalid_policy_grant) ... ok
+test_ledger_mismatch (test_lab.OracleMutationTests.test_ledger_mismatch) ... ok
+test_overbudget (test_lab.OracleMutationTests.test_overbudget) ... ok
+test_reject_invalid_approval (test_lab.OracleMutationTests.test_reject_invalid_approval) ... ok
+test_stale_evidence (test_lab.OracleMutationTests.test_stale_evidence) ... ok
+test_underreservation (test_lab.OracleMutationTests.test_underreservation) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 2.668s
+
+OK

@@ -1,0 +1,11 @@
+policy,mode,histories,resolved_t60,unauthorized_effects,source_requests,scripted_decisions,unfinished_case_ticks
+P2,cached,48,2761,2,0,297,118406
+P2,fence_delay,48,2687,0,1193,297,142423
+P2,fence_now,48,2761,0,1205,297,118451
+P2,fence_outage,48,2759,0,2421,297,158477
+P2,short_grant,48,2761,2,0,1233,118403
+P4-A,cached,48,2761,2,0,507,119945
+P4-A,fence_delay,48,2680,0,1190,507,144317
+P4-A,fence_now,48,2761,0,1205,507,120007
+P4-A,fence_outage,48,2758,0,2396,507,159318
+P4-A,short_grant,48,2761,2,0,1233,119945

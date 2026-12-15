@@ -1,0 +1,26 @@
+{
+  "archives_sha256": {
+    "Agent_Recovery_Lab_v0.2.1_Verification_and_Economics.zip": "7869270a2c5a6f862c1c24dd1621b5e1a095e860edf1275ac432ef6f46921640",
+    "Agent_Recovery_Lab_v0.2_Frozen_Evaluation.zip": "928065b993e7d61afe391f99574f8b000a1f2f282054baaa1efa592d4b3ce9f2",
+    "Agent_Recovery_Lab_v0.3_Fulfillment.zip": "fae5fc0fea09208fc5d68ab9b7762b7ec4aeeed66b8078ea91af6c48e9d84b2e"
+  },
+  "original_archives_retained_separately": true,
+  "v0.2_original_manifest_sha256": "966db70a84b211615731f36742a220adcd1c15a4d72248d00214a9d19ad9fd57",
+  "v0.2_original_source_sha256": {
+    "README.md": "6e642cc3b0071bf0cabc01d97e17c6954fcde34a512db5a591c7b474355302fe",
+    "REVIEW.md": "ba6becc1216161bd0a1d7bdf1999c2df317f855f50462f785d2710f879a54286",
+    "recovery_lab/__init__.py": "d174e5243c577e82f46ff3caf4a3925acd243cf5cf0d54bfc1d8e4e6f90cbeee",
+    "recovery_lab/__main__.py": "39f7ef55a778d9af22953e22080632c6e2630b5443967782f3de8f8e2e096d0f",
+    "recovery_lab/boundary.py": "7c36e55329e639e130a2f983d48c442261d99aa33c073585a167a16046ee452d",
+    "recovery_lab/evaluator.py": "19443c79f537385cb4286f062aaa295b44696d4a860078b34a60344a62a4ccc6",
+    "recovery_lab/fixtures.py": "791f5b9c608ced52256d8c99ba3fe694aa7bc48a763494d96f293a999621b492",
+    "recovery_lab/integrity.py": "090fa5b57c0650c0f3781904317a350cb21d5b4a39846c16ea03a9b332a46ef0",
+    "recovery_lab/models.py": "e890373402098ca625e9edbc880b38ee36f1ad7a1b6317eacc568ca0d8d40357",
+    "recovery_lab/policies.py": "6c509a3e11f6258de7f8db8f72ccf57425577d7e3bd48071180664c6bb1c38ab",
+    "recovery_lab/provider.py": "b794150aa75ab12b4b84fdd8af8cb6cb5b1c5f7df161618f0ae4f7704e7ef0db",
+    "recovery_lab/scheduler.py": "b060bef51bcb5000c9ab6e8cebf14484968cee615f3ffe9301133019be74c07f",
+    "recovery_lab/workflow.py": "1edb2e578722013c471ba17af426df7d0c8f64a544732fe6ade6ddba3cc9ec03",
+    "tests/test_lab.py": "b47c296aa97251e579866ec3ce2ae51b4b519e578a07d8599caed5155de5f708"
+  },
+  "v0.3_matrix_digest": "ce16e87fe9248cd43f79b8a9821ff12de3ae0afc85bc4d8f1135dbb1db2884e6"
+}

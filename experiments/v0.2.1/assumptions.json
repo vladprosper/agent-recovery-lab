@@ -1,0 +1,47 @@
+{
+  "low_cost": {
+    "recoverable": 1.0,
+    "remediation_min": 10,
+    "hourly": 45,
+    "human_fraction": 0.05,
+    "decision_min": 1,
+    "tick_minutes": 0.25,
+    "delay_per_case_hour": {
+      "INFO": 2,
+      "RECOMMEND": 0,
+      "REFUND": 4,
+      "ADJUST": 3
+    },
+    "check_cost": 0.001
+  },
+  "illustrative": {
+    "recoverable": 0.8,
+    "remediation_min": 20,
+    "hourly": 90,
+    "human_fraction": 0.25,
+    "decision_min": 3,
+    "tick_minutes": 1,
+    "delay_per_case_hour": {
+      "INFO": 6,
+      "RECOMMEND": 3,
+      "REFUND": 12,
+      "ADJUST": 9
+    },
+    "check_cost": 0.01
+  },
+  "high_cost": {
+    "recoverable": 0.2,
+    "remediation_min": 60,
+    "hourly": 150,
+    "human_fraction": 0.75,
+    "decision_min": 5,
+    "tick_minutes": 3,
+    "delay_per_case_hour": {
+      "INFO": 12,
+      "RECOMMEND": 6,
+      "REFUND": 24,
+      "ADJUST": 18
+    },
+    "check_cost": 0.1
+  }
+}

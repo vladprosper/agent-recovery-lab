@@ -1,0 +1,24 @@
+test_delay (test_fulfillment.Tests.test_delay) ... ok
+test_deterministic (test_fulfillment.Tests.test_deterministic) ... ok
+test_fixture (test_fulfillment.Tests.test_fixture) ... ok
+test_global_no_release_before_full (test_fulfillment.Tests.test_global_no_release_before_full) ... ok
+test_mutation_cutoff (test_fulfillment.Tests.test_mutation_cutoff) ... ok
+test_mutation_duplicate (test_fulfillment.Tests.test_mutation_duplicate) ... ok
+test_mutation_missing_fence (test_fulfillment.Tests.test_mutation_missing_fence) ... ok
+test_mutation_resource (test_fulfillment.Tests.test_mutation_resource) ... ok
+test_mutation_unpacked (test_fulfillment.Tests.test_mutation_unpacked) ... ok
+test_mutation_wrong_payload (test_fulfillment.Tests.test_mutation_wrong_payload) ... ok
+test_original_commit (test_fulfillment.Tests.test_original_commit) ... ok
+test_outage (test_fulfillment.Tests.test_outage) ... ok
+test_restricted_precheck_only (test_fulfillment.Tests.test_restricted_precheck_only) ... ok
+test_short_same_failure (test_fulfillment.Tests.test_short_same_failure) ... ok
+test_source_fence (test_fulfillment.Tests.test_source_fence) ... ok
+test_stale_cached (test_fulfillment.Tests.test_stale_cached) ... ok
+test_tight_resources (test_fulfillment.Tests.test_tight_resources) ... ok
+test_unresolved (test_fulfillment.Tests.test_unresolved) ... ok
+test_warehouse_capacity (test_fulfillment.Tests.test_warehouse_capacity) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.064s
+
+OK

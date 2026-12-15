@@ -1,2 +1,64 @@
-# agent-recovery-lab
-Reproducible research on AI agent recovery, business continuity, transaction authorization and recovery economics
+# Agent Recovery Lab
+
+**Research companion to _Beyond the Kill Switch: The Economics of AI Agent Recovery_**
+
+Vlad Stojanovski · independent research · private review repository (not a published paper or production implementation).
+
+An enterprise agent can be stopped while earlier business actions remain unresolved. Restoring its permission to operate does not establish that it is safe to retry an earlier action, release reservations, or execute a newly requested transaction. This repository studies those distinctions using deterministic synthetic business workflows.
+
+## The problem in business terms
+
+At 9 a.m., a fictional industrial replacement-parts distributor stops its order-release agent after a warehouse instruction for a $25,000 order goes unconfirmed. The firm cannot safely infer that the instruction failed. Until it knows the outcome, it retains credit and stock reservations and does not retry the original order. Meanwhile, new orders must be checked, prepared and handed to carriers before a deadline.
+
+Two recovery strategies are compared: **global suspension**, which holds all new releases until the original transaction is reconciled and full restart permission is granted, and **selective recovery**, which allows eligible new releases after containment and a scoped grant while retaining the original obligation and its reservations. The question is how much legitimate work gets done before a deadline, not just whether the agent restarts.
+
+| Selected 60-order late-reconciliation fixture | Global suspension | Selective recovery with immediate current approval check |
+| --- | ---: | ---: |
+| Legitimate releases by noon | 0 | 58 |
+| Regular carrier dispatches at 1 p.m. | 0 | 47 |
+| Expedited dispatches at 2 p.m. | 12 | 9 |
+| Legitimate dispatches by 2 p.m. | 12 | 56 |
+| Unshipped | 48 | 4 |
+| Detected unauthorized shipments | 0 | 0 |
+
+The original order is excluded from the 60 new orders. This is one matched designed fixture, not a production benefit or universal safety guarantee. A **separate** stale-approval fixture shows that cached approval and more frequent grant renewal each allow the same two unauthorized shipments. A serialized current approval check at admission prevents both. Delayed or unavailable checks reduce legitimate progress.
+
+![Legitimate fulfillment outcomes](figures/fulfillment-outcomes.svg)
+
+## Start here
+
+1. [Research questions and contribution](docs/research-questions.md).
+2. [Business scenario and clock](docs/fulfillment-scenario.md).
+3. [Recovery policies and authority boundaries](docs/recovery-architecture.md).
+4. [Experimental design](docs/experimental-design.md), [scenario catalog](docs/scenario-catalog.md) and [evaluation](docs/evaluation.md).
+5. [Claim-to-evidence register](docs/claim-evidence.md), [data dictionary](docs/data-dictionary.md), [trace walkthrough](docs/trace-walkthrough.md).
+6. [Economics](docs/economics.md), [limitations](docs/limitations.md), and [reproduction guide](docs/reproduction.md).
+7. [Evidence and archive provenance](docs/evidence-and-provenance.md), [source map](docs/source-map.md), [research context](docs/research-context.md).
+
+## Reproduce the flagship experiment
+
+Python 3.11+ standard library. No API keys, services, model calls or actual transactions. Original experiments used Python 3.13.5; repository assembly reproduced v0.3 on Python 3.12.16.
+
+    python tools/reproduce.py verify
+    python tools/reproduce.py tests
+    python tools/reproduce.py fulfillment --out local-runs/fulfillment-replay
+    python tools/inspect_results.py
+    python tools/figures.py --out local-runs/figures
+
+Use a new output directory each time. The fulfillment command compares regenerated CSV and all reconstructed original history bytes. Verify checks the payload manifest and original executable-source and fixture hashes. See the reproduction guide for the stricter v0.2 archive interpreter requirement and v0.2.1 extension inputs. Do not mistake a successful test suite or same-source repeat for independent empirical replication.
+
+## Three experiment families
+
+| Version | Question | Recorded design |
+| --- | --- | --- |
+| [v0.2](experiments/v0.2/README.md) | Does elaborate dependency-aware recovery improve on strong conventional recovery? | 204 histories and normalized replay. Negative result: P4-A did not outperform P2. |
+| [v0.2.1](experiments/v0.2.1/README.md) | Does verification of current approval/entitlement state change safety and service, under latency and unavailability? | 480 matched histories, 50 final-source repeats, source-event audit; hypothetical economics. |
+| [v0.3](experiments/v0.3/README.md) | What happens to legitimate fulfillment under different recovery and verification policies? | 144 matched histories and all 144 deterministic repeats; original primary histories included. |
+
+These are separate synthetic experiments, not a pooled sample or a validated live agent deployment.
+
+## Status
+
+The paper is being developed. Public release and redistribution licensing are pending. No release DOI exists. No IBM/client data, proprietary product integration, live LLM, live IAM, network failure, actual warehouse or real operating-cost measurement is represented. See [citing](docs/citing.md) and [release review](docs/review-and-release.md).
+
+This independent research does not represent endorsement by IBM or any other organization.
