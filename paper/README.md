@@ -1,33 +1,40 @@
 # Beyond the Kill Switch: Which Work Can Restart?
 
-**Simulating AI agent recovery while a transaction is unresolved**
+**How to decide which orders can proceed after an AI agent stops**
 
-Vlad Stojanovski · Public working paper v0.2 · December 15, 2026
+Vladimir Stojanovski · Independent working paper v0.4 · December 15, 2026
 
-[Read the 40-page PDF](Beyond_the_Kill_Switch_Working_Paper_v0.2.pdf)
+**[Read the current paper (PDF, 44 pages)](Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf)** · [Code and evidence](https://github.com/vladprosper/agent-recovery-lab/tree/90d3997239c56b0bf98531de9099358c01511e4f) · [Reproduction guide](../docs/reproduction.md)
 
-This independent working draft is open to technical review. It has not been peer reviewed, and does not represent IBM research or a production implementation.
+A distributor stops an AI agent after a warehouse fails to confirm a $25,000 order. The distributor keeps the stock and credit reserved. Must the next 60 orders wait?
 
-## What the paper examines
+In one simulation, waiting for confirmation leaves time to ship 12 orders. Two rules for resuming work early each ship 56, but only 53 orders appear in both sets. One rule requires four more expedited shipments. At an assumed $150 extra per order, the difference is $600.
 
-A fictional replacement-parts distributor stops its agent after receiving no confirmation for a $25,000 order. New orders must still reach the carrier while the original stock and credit commitments are unresolved. Three deterministic simulation studies examine what can restart, what must remain on hold and what current transaction-level approval can establish. In one designed 60-order fixture, selective recovery with current approval checks dispatched 56 legitimate orders by the final pickup, versus 12 under a full hold, with no detected unauthorized shipments in either arm. This is not a general safety guarantee or real-world savings measurement. The refund study also found that more elaborate version-scoped recovery did not outperform a strong conventional baseline.
+- **Sections 7.1–7.4** trace the shipping deadlines and show what changes when the warehouse never answers.
+- **Sections 7.5–7.6** compare the two restart rules under different workloads and packing constraints.
+- **Sections 8–9** explain the cost assumptions and the controls a real system would need.
+- **Appendix A** connects the claims to the [original evidence](https://github.com/vladprosper/agent-recovery-lab/tree/09a6fb2f9e435e459011bdfbd7deeb120a6d6c3a) and [follow-up results](https://github.com/vladprosper/agent-recovery-lab/blob/90d3997239c56b0bf98531de9099358c01511e4f/evidence/v0.4/RESULTS.md).
 
-## Cite the working paper
+This independent working paper has not been peer reviewed. The experiments use synthetic orders and scripted decisions. The findings do not establish production safety, actual savings or IBM endorsement.
 
-Stojanovski, Vlad. 2026. *Beyond the Kill Switch: Which Work Can Restart? — Simulating AI agent recovery while a transaction is unresolved.* Independent working paper v0.2, December 15, 2026. Agent Recovery Lab. https://github.com/vladprosper/agent-recovery-lab/blob/main/paper/Beyond_the_Kill_Switch_Working_Paper_v0.2.pdf.
+## Suggested citation
 
-For precise reproduction, use the [frozen evidence commit](https://github.com/vladprosper/agent-recovery-lab/tree/09a6fb2f9e435e459011bdfbd7deeb120a6d6c3a); paper version and experiment versions are separate. Use the commit-specific paper permalink when citing an archived revision. No DOI has been assigned.
+Stojanovski, Vladimir. 2026. *Beyond the Kill Switch: Which Work Can Restart? How to decide which orders can proceed after an AI agent stops.* Independent working paper v0.4, December 15. [Agent Recovery Lab](https://github.com/vladprosper/agent-recovery-lab/blob/main/paper/Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf).
 
-## Version record
+## Public versions
 
-| Paper version | Date | Status |
-|---|---|---|
-| v0.2 | 2026-12-15 | First public working draft; independent critical review remains open. |
+| Paper | Date | Scope |
+| --- | --- | --- |
+| [v0.4 PDF](Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf) | December 15, 2026 | Current paper. Adds a comparison of two selective restart rules, additional checks of the event histories and tests of queue order, capacity and timing. |
+| [v0.2 PDF](Beyond_the_Kill_Switch_Working_Paper_v0.2.pdf) | December 15, 2026 | First public working paper. Covers the refund studies and original warehouse simulation. |
 
-The original v0.1 was a private review draft, not an earlier public release. Future revisions should be added under new versioned file names and documented here rather than overwriting this PDF. No new experiments were run to prepare this public copy; release-status wording, copyright notice and pagination were adjusted.
+Paper v0.3 was an intermediate review draft. The original warehouse experiment carries its own version number, v0.3. No DOI has been assigned.
 
-PDF SHA-256: `25aa2f0fb75d75b109a44f09cbab089dc1382f6897a01b89b4b5210551f6f0c0`
+### PDF checksums (SHA-256)
+
+- v0.4 <code>371c8e6279edec68d9b7ed9548297830ba432c18cdcaa7af1d073fabb8c55da5</code>
+- v0.2 <code>25aa2f0fb75d75b109a44f09cbab089dc1382f6897a01b89b4b5210551f6f0c0</code>
 
 ## Reuse
 
-Copyright © 2026 Vlad Stojanovski. The manuscript and figures are not MIT-licensed. The original Python simulation, test and tooling code is MIT-licensed within the scope described in [LICENSE](../LICENSE). Follow the citation and evidence links; see [limitations](../docs/limitations.md) and [reproduction](../docs/reproduction.md).
+Copyright © 2026 Vlad Stojanovski. The author retains copyright in the paper, figures, research documentation and archived data. The MIT license applies to the original Python simulation, test and tooling code as described in [LICENSE](../LICENSE).

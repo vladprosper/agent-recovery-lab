@@ -1,5 +1,9 @@
 # Review and release status
 
+[Working paper v0.4](../paper/Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf) is the current public version. It incorporates the [warehouse follow-up](https://github.com/vladprosper/agent-recovery-lab/tree/90d3997239c56b0bf98531de9099358c01511e4f). The [earlier paper and PDF checksums](../paper/README.md) remain available. Independent review is open.
+
+## Original release checklist
+
 - Confirm author, independent research description, related-work review and claims.
 - Verify frozen inputs/source, test/run receipts, representative traces and claim register.
 - Independently challenge conventional-baseline fairness, evaluator coverage, verification atomicity, deadlines and costs.

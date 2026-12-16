@@ -1,6 +1,6 @@
 # Related-work starting points and research context
 
-This is the original preliminary reading map, not the full related-work review. See section 2 and the references in the [working paper v0.2](../paper/Beyond_the_Kill_Switch_Working_Paper_v0.2.pdf) for the more complete comparison and contribution boundary. Independent review remains open.
+This is the original preliminary reading map, not the full related-work review. See section 2 and the references in the [working paper v0.4](../paper/Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf) for the more complete comparison and contribution boundary. Independent review remains open.
 
 | Source | Why examine it |
 | --- | --- |

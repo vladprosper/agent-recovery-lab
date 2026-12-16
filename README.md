@@ -2,9 +2,9 @@
 
 **Research companion to _Beyond the Kill Switch: Which Work Can Restart?_**
 
-Vlad Stojanovski · independent research · public working paper v0.2 (not peer reviewed; not a production implementation).
+Vladimir Stojanovski · Independent working paper v0.4 · December 15, 2026 · Not peer reviewed
 
-**[Read the working paper (PDF)](paper/Beyond_the_Kill_Switch_Working_Paper_v0.2.pdf)** — [Paper, citation and version history](paper/README.md) · [Reproduce the results](docs/reproduction.md)
+**[Read the working paper v0.4 (PDF, 44 pages)](paper/Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf)** — [Paper, citation and version history](paper/README.md) · [Reproduce the results](docs/reproduction.md)
 
 An enterprise agent can be stopped while earlier business actions remain unresolved. Restoring its permission to operate does not establish that it is safe to retry an earlier action, release reservations, or execute a newly requested transaction. This repository studies those distinctions using deterministic synthetic business workflows.
 
@@ -23,7 +23,7 @@ The original comparison uses two policies. **Global suspension** holds all new r
 | Unshipped | 48 | 4 |
 | Detected unauthorized shipments | 0 | 0 |
 
-The original order is excluded from the 60 new orders. This is one matched designed fixture, not a production benefit or universal safety guarantee. A **separate** stale-approval fixture shows that cached approval and more frequent grant renewal each allow the same two unauthorized shipments. A serialized current approval check at admission prevents both. Delayed or unavailable checks reduce legitimate progress.
+These counts exclude the original order. The warehouse reported at 12:30 p.m. that it had never accepted that order. Both trucks left after the answer arrived. Starting work earlier let eligible orders meet the noon cutoff for regular pickup. A **separate** stale-approval fixture shows that cached approval and more frequent grant renewal each allow the same two unauthorized shipments. A serialized current approval check at admission prevents both. Delayed or unavailable checks reduce legitimate progress.
 
 ![Legitimate fulfillment outcomes](figures/fulfillment-outcomes.svg)
 
@@ -60,7 +60,7 @@ Python 3.11+ standard library. No API keys, services, model calls or actual tran
 
 Use a new output directory each time. The fulfillment command compares regenerated CSV and all reconstructed original history bytes. Verify checks the payload manifest and original executable-source and fixture hashes. See the reproduction guide for the stricter v0.2 archive interpreter requirement and v0.2.1 extension inputs. Do not mistake a successful test suite or same-source repeat for independent empirical replication.
 
-## Three experiment families
+## Experiments by version
 
 | Version | Question | Recorded design |
 | --- | --- | --- |
@@ -73,6 +73,8 @@ These are separate synthetic experiments, not a pooled sample or a validated liv
 
 ## Status
 
-The paper is a publicly shared working draft, version 0.2, dated December 15, 2026. The public paper covers the first three studies. Experiment v0.4 is a separately documented follow-up. The original evidence is pinned to [commit 09a6fb2f9e435e459011bdfbd7deeb120a6d6c3a](https://github.com/vladprosper/agent-recovery-lab/tree/09a6fb2f9e435e459011bdfbd7deeb120a6d6c3a). The author welcomes technical scrutiny and may release later revisions separately. No DOI or peer review exists. No IBM/client data, proprietary product integration, live LLM, live IAM, network failure, actual warehouse or real operating-cost measurement is represented. See [citing](docs/citing.md) and [release review](docs/review-and-release.md).
+Working paper v0.4 includes the [original experiments](https://github.com/vladprosper/agent-recovery-lab/tree/09a6fb2f9e435e459011bdfbd7deeb120a6d6c3a) and the [warehouse follow-up](https://github.com/vladprosper/agent-recovery-lab/tree/90d3997239c56b0bf98531de9099358c01511e4f). Section 7 compares orders at both pickups. Section 8 prices the differences using illustrative assumptions. See the [version history](paper/README.md) for the earlier public draft and [citation guidance](docs/citing.md) for the evidence behind each version.
+
+The simulations use synthetic orders and scripted decisions. They do not measure production safety or actual savings. No DOI has been assigned. [Technical review](docs/review-and-release.md) remains open.
 
 The original Python simulation, test and tooling code is MIT-licensed; the paper, figures, research documentation and archived data remain copyright © 2026 Vlad Stojanovski. See [LICENSE](LICENSE) for exact scope and permissions. This independent research does not represent endorsement by IBM or any other organization.

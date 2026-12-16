@@ -1,6 +1,6 @@
 # Inspect one comparison from input to outcome
 
-Start with [the results](../evidence/v0.4/RESULTS.md) and [design record](../experiments/v0.4/protocol.md). The numbers below refer to experiment v0.4. The existing public paper v0.2 describes the earlier experiments. The labels “private” in archived reports record their original drafting status.
+Start with [the results](../evidence/v0.4/RESULTS.md) and [design record](../experiments/v0.4/protocol.md). The numbers below refer to experiment v0.4. Sections 7 and 8 of [working paper v0.4](../paper/Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf) discuss the results alongside the earlier experiments. The labels “private” in archived reports record their original drafting status.
 
 ## Follow one order
 In comparison 57, the original instruction uses account C0 and item S0. The model holds $25,000 of a $65,000 limit, with $10,000 already used, leaving $30,000. It retains two of 20 units. The spare-balance policy commits $30,000 of additional credit and 14 units of S0 before reconciliation. Fifteen early releases share at least one resource with the original. The shared-resource policy blocks those overlaps until full permission even if sufficient capacity remains.

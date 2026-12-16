@@ -2,7 +2,7 @@
 
 **Warehouse supplement v0.4** · [Interpret results](../evidence/v0.4/RESULTS.md) · [Follow one order](supplement-v0.4.md) · [Reproduce the tests](../experiments/v0.4/README.md)
 
-Read README first for business rationale and representative results, or [read the working paper v0.2](../paper/Beyond_the_Kill_Switch_Working_Paper_v0.2.pdf). Then choose your path:
+Read README first for business rationale and representative results, or [read the working paper v0.4](../paper/Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf). Then choose your path:
 
 - **Enterprise architects:** [scenario](fulfillment-scenario.md), [architecture](recovery-architecture.md), [economics](economics.md), [limitations](limitations.md), [glossary](glossary.md).
 - **Engineers and evaluators:** [experimental design](experimental-design.md), [source map](source-map.md), [evaluation](evaluation.md), [data dictionary](data-dictionary.md), [scenario catalog](scenario-catalog.md), [trace walkthrough](trace-walkthrough.md), [reproduction](reproduction.md).
