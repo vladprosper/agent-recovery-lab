@@ -17,8 +17,10 @@ def history_bytes():
     assert len(b.splitlines())==144
     return b
 def verify():
+    current=E/"payload-sha256-v0.4.txt"
     public_manifest=E/"payload-sha256-public-v0.2.txt"
     manifest_path=public_manifest if public_manifest.is_file() else E/"payload-sha256.txt"
+    if current.is_file(): manifest_path=current
     lines=manifest_path.read_text().splitlines()
     for line in lines:
         sha,name=line.split("  ",1)
@@ -44,6 +46,7 @@ def tests():
     for v in ("v0.2","v0.2.1","v0.3"):
         print("Testing",v,flush=True)
         run(["-m","unittest","-v"] if v=="v0.3" else ["-m","unittest","discover","-s","tests","-v"],ROOT/"experiments"/v)
+    run(["test_supplement.py","-v"],ROOT/"experiments/v0.4")
 def fulfillment(out):
     run(["fulfillment.py","--out",str(out)],ROOT/"experiments/v0.3")
     assert (out/"summary.csv").read_bytes()==(E/"v0.3/summary.csv").read_bytes(),"summary differs; preserve output"
@@ -55,13 +58,15 @@ def extension_inputs(out):
         (out/name).write_bytes(gzip.decompress((E/"v0.2.1"/(name+".gz")).read_bytes()))
     print("Staged original extension data",out)
 def main():
+    if not __debug__: raise RuntimeError("Use Python without -O for verification")
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("command",choices=["verify","tests","fulfillment","extension-inputs"])
+    p.add_argument("command",choices=["verify","tests","fulfillment","supplement","extension-inputs"])
     p.add_argument("--out",type=Path)
     a=p.parse_args()
-    if a.command in ("fulfillment","extension-inputs") and (a.out is None or a.out.exists()):p.error("fresh --out required")
+    if a.command in ("fulfillment","supplement","extension-inputs") and (a.out is None or a.out.exists()):p.error("fresh --out required")
     if a.command=="verify":verify()
     elif a.command=="tests":tests()
     elif a.command=="fulfillment":fulfillment(a.out.resolve())
+    elif a.command=="supplement":run(["run.py","--out",str(a.out.resolve()),"--verify"],ROOT/"experiments/v0.4")
     else:extension_inputs(a.out.resolve())
 if __name__=="__main__":main()

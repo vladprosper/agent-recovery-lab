@@ -5,10 +5,11 @@ Use isolated local checkout, Python 3.11+ standard library. No server, credentia
     python tools/reproduce.py verify
     python tools/reproduce.py tests
     python tools/reproduce.py fulfillment --out local-runs/fulfillment-replay
+    python tools/reproduce.py supplement --out local-runs/check-v04
     python tools/inspect_results.py
     python tools/figures.py --out local-runs/figures
 
-Verify checks the included file inventory using the public package manifest when present (otherwise the historical assembly manifest), source identity and reconstructed historical bytes. The frozen research snapshot and its original manifest remain unchanged at commit 09a6fb2f9e435e459011bdfbd7deeb120a6d6c3a. Tests execute all three suites. Fulfillment runs original v0.3 source and compares summary.csv and concatenated histories byte-for-byte. Assembly Python 3.12.16; archived main Python 3.13.5. If results differ preserve both outputs, report deviation; never change expected hashes.
+Verify checks the included file inventory using the v0.4 manifest when present, then the earlier public package manifest (otherwise the historical assembly manifest), source identity and reconstructed historical bytes. The frozen research snapshot and its original manifest remain unchanged at commit 09a6fb2f9e435e459011bdfbd7deeb120a6d6c3a. Tests execute all four suites. Fulfillment runs original v0.3 source and compares summary.csv and concatenated histories byte-for-byte. Assembly Python 3.12.16; archived main Python 3.13.5. If results differ preserve both outputs, report deviation; never change expected hashes.
 
 ## v0.2 original full freeze
 
@@ -34,6 +35,15 @@ Full run uses run_extension.py --out new_full_run (480 histories) and can be tim
 
 ## Targeted inspection
 
+    python tools/reproduce.py supplement --out local-runs/check-v04
     python tools/inspect_results.py --family stale_approval --load 60
 
 Generated charts derive from archived CSVs, not manual transcription or a new experiment.
+
+
+## Warehouse supplement and figures
+The supplement command requires Python with lzma support. It checks the archived 144 outcomes, replays 36 overlapping treatment histories and verifies all five generated CSVs plus the 540 uncompressed journal records. Keep assertions enabled. See [the inspection guide](supplement-v0.4.md). For optional graphics, use NumPy and Matplotlib (tested with 2.3.5 and 3.10.8). Simulation and verification need only the standard library.
+
+    python tools/paper_figures_v04.py local-runs/paper-figures
+
+This creates 13 PNGs and corresponding SVGs. Rendering depends on fonts and library versions. The two archived SVGs illustrate the new comparisons. The original v0.2 public and assembly manifests describe their own pinned commits. The v0.4 inventory covers this checkout except for its own digest file.
