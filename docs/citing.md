@@ -2,7 +2,7 @@
 
 ## Working paper
 
-Stojanovski, Vladimir. 2026. [*Beyond the Kill Switch: Which Work Can Restart?*](../paper/Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf) Independent working paper v0.4, December 15. Agent Recovery Lab. This paper has not been peer reviewed and has no DOI. See the [version history](../paper/README.md) for the archived v0.2 paper and both PDF checksums.
+Stojanovski, Vladimir. 2026. [*Beyond the Kill Switch: Which Work Can Restart?*](../paper/Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf) Independent working paper v0.4, December 15. Zenodo. [10.5281/zenodo.25528347](https://doi.org/10.5281/zenodo.25528347). This paper has not been peer reviewed. See the [version history](../paper/README.md) for the archived v0.2 paper and both PDF checksums.
 
 ## Research software and data
 

@@ -19,7 +19,7 @@ This independent working paper has not been peer reviewed. The experiments use s
 
 ## Suggested citation
 
-Stojanovski, Vladimir. 2026. *Beyond the Kill Switch: Which Work Can Restart? How to decide which orders can proceed after an AI agent stops.* Independent working paper v0.4, December 15. [Agent Recovery Lab](https://github.com/vladprosper/agent-recovery-lab/blob/main/paper/Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf).
+Stojanovski, Vladimir. 2026. *Beyond the Kill Switch: Which Work Can Restart? How to decide which orders can proceed after an AI agent stops.* Independent working paper v0.4, December 15. Zenodo. [10.5281/zenodo.25528347](https://doi.org/10.5281/zenodo.25528347).
 
 ## Public versions
 
@@ -28,7 +28,7 @@ Stojanovski, Vladimir. 2026. *Beyond the Kill Switch: Which Work Can Restart? Ho
 | [v0.4 PDF](Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf) | December 15, 2026 | Current paper. Adds a comparison of two selective restart rules, additional checks of the event histories and tests of queue order, capacity and timing. |
 | [v0.2 PDF](Beyond_the_Kill_Switch_Working_Paper_v0.2.pdf) | December 15, 2026 | First public working paper. Covers the refund studies and original warehouse simulation. |
 
-Paper v0.3 was an intermediate review draft. The original warehouse experiment carries its own version number, v0.3. No DOI has been assigned.
+Paper v0.3 was an intermediate review draft. The original warehouse experiment carries its own version number, v0.3. The Zenodo DOI above identifies the v0.4 paper.
 
 ### PDF checksums (SHA-256)
 

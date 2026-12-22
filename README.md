@@ -4,7 +4,7 @@
 
 Vladimir Stojanovski · Independent working paper v0.4 · December 15, 2026 · Not peer reviewed
 
-**[Read the working paper v0.4 (PDF, 44 pages)](paper/Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf)** — [Paper, citation and version history](paper/README.md) · [Reproduce the results](docs/reproduction.md)
+**[Read the working paper v0.4 (PDF, 44 pages)](paper/Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf)** · [Cite v0.4 on Zenodo](https://doi.org/10.5281/zenodo.25528347) · [Paper, citation and version history](paper/README.md) · [Reproduce the results](docs/reproduction.md)
 
 An enterprise agent can be stopped while earlier business actions remain unresolved. Restoring its permission to operate does not establish that it is safe to retry an earlier action, release reservations, or execute a newly requested transaction. This repository studies those distinctions using deterministic synthetic business workflows.
 
@@ -75,6 +75,6 @@ These are separate synthetic experiments, not a pooled sample or a validated liv
 
 Working paper v0.4 includes the [original experiments](https://github.com/vladprosper/agent-recovery-lab/tree/09a6fb2f9e435e459011bdfbd7deeb120a6d6c3a) and the [warehouse follow-up](https://github.com/vladprosper/agent-recovery-lab/tree/90d3997239c56b0bf98531de9099358c01511e4f). Section 7 compares orders at both pickups. Section 8 prices the differences using illustrative assumptions. See the [version history](paper/README.md) for the earlier public draft and [citation guidance](docs/citing.md) for the evidence behind each version.
 
-The simulations use synthetic orders and scripted decisions. They do not measure production safety or actual savings. No DOI has been assigned. [Technical review](docs/review-and-release.md) remains open.
+The simulations use synthetic orders and scripted decisions. They do not measure production safety or actual savings. [Technical review](docs/review-and-release.md) remains open.
 
 The original Python simulation, test and tooling code is MIT-licensed; the paper, figures, research documentation and archived data remain copyright © 2026 Vlad Stojanovski. See [LICENSE](LICENSE) for exact scope and permissions. This independent research does not represent endorsement by IBM or any other organization.
