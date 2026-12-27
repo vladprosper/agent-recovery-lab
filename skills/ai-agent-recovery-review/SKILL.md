@@ -9,6 +9,12 @@ Use this skill when an enterprise AI agent has stopped in the middle of work. So
 
 The method draws on Vladimir Stojanovski's Agent Recovery Lab. Start with the interruption record, what the relevant business systems can confirm, the agent's authorized actions, the resources reserved and incoming work. Produce a review of which work should stay on hold, which could resume if authorized, what information is missing and how to test recovery. The skill helps plan and audit recovery; it does not operate production systems.
 
+## Try it with one prompt
+
+> A warehouse instruction timed out before the order agent was stopped. It may already have shipped. Three new orders arrived, some sharing stock. Design a recovery review without retrying, releasing reservations or restarting anything.
+
+Expected output: A list of unresolved transactions, the source evidence still needed, which new cases are held or eligible for fresh authorization, and a proposed test of deadlines, duplicate effects and revocation. No model calls are needed for this example.
+
 ## Reconstruct the interruption
 
 Establish the stopped agent, scope, timestamp or event sequence, business workflow, operators and authoritative systems. For each affected operation record an identifier, original requested transaction, downstream acknowledgement or independent evidence, required current authority, affected resources, deadlines and irreversible effects. Record the outcome as confirmed applied, confirmed not applied, or unknown. A missing acknowledgement or revoked agent permission does not establish whether the business operation happened.
