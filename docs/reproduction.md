@@ -1,13 +1,18 @@
 # Reproduction guide
 
-Use isolated local checkout, Python 3.11+ standard library. No server, credentials, live orders, provider or paid API. Run from repo root, use fresh output directories; evidence is read-only by convention.
+Use isolated local checkout, Python 3.11+ standard library. No server, credentials, live orders, provider or paid API. Run from repo root; evidence is read-only by convention. For a quick inspection and test, run these three commands first:
 
-    python tools/reproduce.py verify
-    python tools/reproduce.py tests
-    python tools/reproduce.py fulfillment --out local-runs/fulfillment-replay
-    python tools/reproduce.py supplement --out local-runs/check-v04
-    python tools/inspect_results.py
-    python tools/figures.py --out local-runs/figures
+    python3 tools/reproduce.py verify
+    python3 tools/inspect_results.py
+    python3 tools/reproduce.py tests
+
+Inspection reads the saved v0.3 late-reconciliation 60-order fixture and requires no simulation run. The [v0.4 results](../evidence/v0.4/RESULTS.md) and [standard comparison data](../evidence/v0.4/standard.csv) provide the three-policy comparison directly.
+
+For deterministic reproduction of the archived v0.3 and v0.4 outputs, use fresh output directories:
+
+    python3 tools/reproduce.py fulfillment --out local-runs/fulfillment-replay
+    python3 tools/reproduce.py supplement --out local-runs/check-v04
+    python3 tools/figures.py --out local-runs/figures
 
 Verify checks the included file inventory using the v0.4 manifest when present, then the earlier public package manifest (otherwise the historical assembly manifest), source identity and reconstructed historical bytes. The frozen research snapshot and its original manifest remain unchanged at commit 09a6fb2f9e435e459011bdfbd7deeb120a6d6c3a. Tests execute all four suites. Fulfillment runs original v0.3 source and compares summary.csv and concatenated histories byte-for-byte. Assembly Python 3.12.16; archived main Python 3.13.5. If results differ preserve both outputs, report deviation; never change expected hashes.
 
@@ -46,4 +51,4 @@ The supplement command requires Python with lzma support. It checks the archived
 
     python tools/paper_figures_v04.py local-runs/paper-figures
 
-This creates 13 PNGs and corresponding SVGs. Rendering depends on fonts and library versions. The two archived SVGs illustrate the new comparisons. The original v0.2 public and assembly manifests describe their own pinned commits. The v0.4 inventory covers this checkout except for its own digest file.
+This creates 13 PNGs and corresponding SVGs. Rendering depends on fonts and library versions. The two archived SVGs illustrate the new comparisons. The original v0.2 public and assembly manifests describe their own pinned commits. The v0.4 inventory covers the listed research-package files, not later portable skill files. Historical manifests stay pinned to their original commits.
