@@ -8,9 +8,9 @@ In one controlled simulation, waiting for confirmation lets the distributor ship
 
 For the warehouse supervisor and finance team, the question is which customer commitments can still be met without jeopardizing the original order. Restarting the agent does not settle it.
 
-**[Read the working paper v0.4 (PDF, 44 pages)](paper/Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf)** · [Cite v0.4 on Zenodo](https://doi.org/10.5281/zenodo.25528347) · [Paper and version history](paper/README.md) · [Reproduce the results](docs/reproduction.md)
+**[Read the revised working paper v0.6 (Zenodo, 44 pages)](https://doi.org/10.5281/zenodo.25863246)** · [Original v0.4 PDF](paper/Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf) · [Cite v0.4 on Zenodo](https://doi.org/10.5281/zenodo.25528347) · [Paper and version history](paper/README.md) · [Reproduce the results](docs/reproduction.md)
 
-Vladimir Stojanovski · Independent working paper, December 15, 2026 · Not peer reviewed. All experiments use deterministic synthetic workflows and scripted decisions, not live AI agents, warehouses or customer records.
+Vladimir Stojanovski · Independent working paper, first published December 15, 2026; editorial revision January 1, 2027 · Not peer reviewed. All experiments use deterministic synthetic workflows and scripted decisions, not live AI agents, warehouses or customer records.
 
 ## Three ways to resume work
 

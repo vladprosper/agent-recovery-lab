@@ -2,9 +2,9 @@
 
 **How to decide which orders can proceed after an AI agent stops**
 
-Vladimir Stojanovski · Independent working paper v0.4 · December 15, 2026
+Vladimir Stojanovski · Independent working paper v0.6 · Revised January 1, 2027 (first published December 15, 2026)
 
-**[Read the current paper (PDF, 44 pages)](Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf)** · [Code and evidence](https://github.com/vladprosper/agent-recovery-lab/tree/90d3997239c56b0bf98531de9099358c01511e4f) · [Reproduction guide](../docs/reproduction.md)
+**[Read the current paper v0.6 (Zenodo, 44 pages)](https://doi.org/10.5281/zenodo.25863246)** · [Original v0.4 PDF](Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf) · [Code and evidence](https://github.com/vladprosper/agent-recovery-lab/tree/90d3997239c56b0bf98531de9099358c01511e4f) · [Reproduction guide](../docs/reproduction.md)
 
 A distributor stops an AI agent after a warehouse fails to confirm a $25,000 order. The distributor keeps the stock and credit reserved. Must the next 60 orders wait?
 
@@ -19,19 +19,21 @@ This independent working paper has not been peer reviewed. The experiments use s
 
 ## Suggested citation
 
-Stojanovski, Vladimir. 2026. *Beyond the Kill Switch: Which Work Can Restart? How to decide which orders can proceed after an AI agent stops.* Independent working paper v0.4, December 15. Zenodo. [10.5281/zenodo.25528347](https://doi.org/10.5281/zenodo.25528347).
+Stojanovski, Vladimir. 2027. *Beyond the Kill Switch: Which Work Can Restart? How to decide which orders can proceed after an AI agent stops.* Independent working paper v0.6, January 1. Zenodo. [10.5281/zenodo.25863246](https://doi.org/10.5281/zenodo.25863246). Cite the original v0.4 as [10.5281/zenodo.25528347](https://doi.org/10.5281/zenodo.25528347).
 
 ## Public versions
 
 | Paper | Date | Scope |
 | --- | --- | --- |
-| [v0.4 PDF](Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf) | December 15, 2026 | Current paper. Adds a comparison of two selective restart rules, additional checks of the event histories and tests of queue order, capacity and timing. |
+| [v0.6 on Zenodo](https://doi.org/10.5281/zenodo.25863246) | January 1, 2027 | Current paper. Editorial and interpretive clarifications; no new experiments or evidence changes. |
+| [v0.4 PDF](Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf) | December 15, 2026 | Earlier public paper. Adds a comparison of two selective restart rules, additional checks of the event histories and tests of queue order, capacity and timing. |
 | [v0.2 PDF](Beyond_the_Kill_Switch_Working_Paper_v0.2.pdf) | December 15, 2026 | First public working paper. Covers the refund studies and original warehouse simulation. |
 
-Paper v0.3 was an intermediate review draft. The original warehouse experiment carries its own version number, v0.3. The Zenodo DOI above identifies the v0.4 paper.
+Paper v0.3 was an intermediate review draft. The original warehouse experiment carries its own version number, v0.3. The v0.4 and v0.6 papers have distinct version DOIs; the experiment version remains v0.4.
 
 ### PDF checksums (SHA-256)
 
+- v0.6 (Zenodo PDF) <code>86bdbc978d4cc790f4949abc2685aff5f065765b3c665179f0d0441b82553b92</code>
 - v0.4 <code>371c8e6279edec68d9b7ed9548297830ba432c18cdcaa7af1d073fabb8c55da5</code>
 - v0.2 <code>25aa2f0fb75d75b109a44f09cbab089dc1382f6897a01b89b4b5210551f6f0c0</code>
 

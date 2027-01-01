@@ -1,6 +1,6 @@
 # Review and release status
 
-[Working paper v0.4](../paper/Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf) is the current public version. It incorporates the [warehouse follow-up](https://github.com/vladprosper/agent-recovery-lab/tree/90d3997239c56b0bf98531de9099358c01511e4f). The [earlier paper and PDF checksums](../paper/README.md) remain available. Independent review is open. The unchanged [v0.4 PDF is archived on Zenodo](https://doi.org/10.5281/zenodo.25528347). Its DOI identifies the paper. To cite the software, use the [experiment and commit](citing.md).
+[Working paper v0.6](https://doi.org/10.5281/zenodo.25863246) is the current public editorial revision; [v0.4](../paper/Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf) remains the original archived paper. V0.6 changes no experiment or evidence. It incorporates the [warehouse follow-up](https://github.com/vladprosper/agent-recovery-lab/tree/90d3997239c56b0bf98531de9099358c01511e4f). The [earlier paper and PDF checksums](../paper/README.md) remain available. Independent review is open. The unchanged [v0.4 PDF is archived on Zenodo](https://doi.org/10.5281/zenodo.25528347). The v0.4 and v0.6 DOIs identify their respective papers. To cite the software, use the [experiment and commit](citing.md).
 
 ## Original release checklist
 
